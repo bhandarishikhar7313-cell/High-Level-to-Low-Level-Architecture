@@ -252,7 +252,7 @@ The report contains:
 ### Clone Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/bhandarishikhar7313-cell/High-Level-to-Low-Level-Architecture
 cd architecture-pipeline
 ```
 
