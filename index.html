@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>ArchAI — Architecture Pipeline</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+  <div class="logo"><span class="logo-glyph">{}</span>ArchAI</div>
+  <div class="hbadge">TASK 3 — ARCHITECTURE PIPELINE</div>
+</header>
+
+<div class="hero">
+  <h1>Business Requirement →<br><span>Technical Architecture</span></h1>
+  <p>Describe what to build in plain English — get modules, schemas, pseudocode & tech stack</p>
+</div>
+
+<div class="container">
+
+  <div class="input-section">
+    <h2>🎯 Describe Your Business Requirement</h2>
+    <div class="input-grid">
+      <div>
+        <label>Business requirement (plain English)</label>
+        <textarea id="requirementInput" placeholder="Example: Build a food delivery app where restaurants can list their menus, customers can place orders, and delivery drivers can accept and fulfill deliveries in real-time..."></textarea>
+        <div class="examples">
+          <span style="font-size:.75rem;color:var(--muted);align-self:center">Try:</span>
+          <div class="ex-pill" onclick="setExample(0)">🛒 E-commerce store</div>
+          <div class="ex-pill" onclick="setExample(1)">🏥 Hospital management</div>
+          <div class="ex-pill" onclick="setExample(2)">📚 Online learning platform</div>
+          <div class="ex-pill" onclick="setExample(3)">🚗 Ride-booking app</div>
+          <div class="ex-pill" onclick="setExample(4)">💬 Real-time chat app</div>
+        </div>
+      </div>
+      <div class="input-controls">
+        <div>
+          <label>Detail level</label>
+          <select id="detailLevel">
+            <option value="quick">Quick Overview</option>
+            <option value="standard" selected>Standard</option>
+            <option value="detailed">Detailed (Enterprise)</option>
+          </select>
+        </div>
+        <button class="btn btn-indigo" onclick="analyzeRequirement()" id="analyzeBtn">
+          <span id="analyzeBtnIcon">⚡</span> Analyze
+        </button>
+        <button class="btn btn-ghost btn-sm" onclick="exportDocx()" id="exportBtn" disabled>
+          📄 Export .docx
+        </button>
+        <button class="btn btn-ghost btn-sm" onclick="copyJSON()" id="copyBtn" disabled>
+          📋 Copy JSON
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="outputArea">
+    <div class="empty"><div class="ei">🏗️</div><p>Enter a business requirement and click Analyze to generate the full technical architecture.</p></div>
+  </div>
+
+</div>
+
+<div id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
